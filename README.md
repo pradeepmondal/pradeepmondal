@@ -1,84 +1,68 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=1F6FEB&vCenter=true&repeat=false&width=435&lines=Hi+there!+I'm+Pradeep+%F0%9F%91%8B" alt="Typing SVG" /></a>
+<div align="center">
 
-[![Website](https://img.shields.io/badge/Portfolio-pradeepmondal.github.io-1f6feb?style=flat-square&logo=google-chrome&logoColor=white)](https://pradeepmondal.github.io)  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/impradeepmondal)  [![GitHub](https://img.shields.io/badge/GitHub-pradeepmondal-181717?style=flat-square&logo=github)](https://github.com/pradeepmondal) 
+# Hi, I'm Pradeep Mondal
 
+<a href="https://pradeepmondal.github.io">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=2563EB&center=true&vCenter=true&width=640&height=36&lines=AI+Engineer+%C2%B7+MLOps+%26+LLMOps;Building+Multi-Agent+%26+Edge+AI+Systems;Data+Science+%40+IIT+Madras" alt="Animated role banner" />
+</a>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-pradeepmondal.github.io-1E3A5F?style=flat-square&logo=google-chrome&logoColor=white)](https://pradeepmondal.github.io)
+[![Blog](https://img.shields.io/badge/Blog-Articles-1E40AF?style=flat-square&logo=markdown&logoColor=white)](https://pradeepmondal.github.io/blog.html)
+[![Email](https://img.shields.io/badge/Email-hi.pradeepmondal%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hi.pradeepmondal@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-impradeepmondal-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/impradeepmondal)
+[![X](https://img.shields.io/badge/X-@ppmtwts-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/ppmtwts)
 
-### Bridging the Gap Between Concept, Code, and Creativity
+</div>
 
-🎓 Data Science @ **IIT Madras** ( GPA: 9.35/10.00 ) <br>
-🔭 I'm currently working on **LLM-based Agentic Workflows** and **Generative AI** <br>
-👯 I'm looking to collaborate on **AI/ML projects**, **Research**, and **Startup Ideas** <br>
-🌱 I'm currently learning about **Advanced Deep Learning Architectures**, **Transformers**, and **Scalable Systems** <br>
-⚡ I've been **TA** @ **IIT Madras**,  **Software Developer - AI Training** @ **Scale AI** <br>
-<br>
+---
 
-### **AI & Agentic Workflow Projects**  
-| Project | Description |  
-|---------|-------------|
-| [TDS Solver](https://github.com/pradeepmondal/tds-solver) | LLM-powered agent that solves TDS course assignments via API — scored a perfect 20/20 on evaluation. The projects has 15 forks and 4 stars on GitHub. |  
-| [LLM-Based Automation Agent](https://github.com/pradeepmondal/llm-based-automation-agent) | Automation agent built with LLMs for intelligent task execution. |
-| [KDSH Fresh: Character-Centric Backstory Verification](https://github.com/nirajkumar1002/kdsh26) | A high-performance pipeline for verifying character backstory consistency in long-form novels. [Part of Hackathon, Teamwork] |
+### About Me
 
+I build **production-grade AI systems**—spanning multi-agent generative pipelines, edge-quantized computer vision, cloud-native MLOps infrastructure, and full-stack software backends.
 
-### **Data Science & ML Projects**  
-| Project | Description |  
-|---------|-------------|  
-| [Engage2Value: From Clicks to Conversions](https://github.com/pradeepmondal/Engage2Value-From-Clicks-to-Conversions) | Kaggle competition — top 200 out of 1790 submissions. Predicted purchase value from engagement features. |  
-| [PowerPlay Analysis](https://github.com/pradeepmondal/PowerPlayAnalysis) | Data-driven cricket analytics using raw Python and Statistics. |  
+- **Education:** Bachelor of Science, Data Science @ **IIT Madras** (2026 · `GPA: 9.36 / 10.00` · *Academic Honors: Certificate of Merit 2025 Awardee*)
+- **Experience:** ex-Undergraduate TA @ **IIT Madras** (mentored 500+ students) · Software Developer – AI Training (Contract) @ **Scale AI** (RLHF for frontier coding models) · Founding Engineer @ **Stealth Startup**
+- **Currently Building:** Multi-agent video/audio pipelines ([`reel-factory`](https://github.com/pradeepmondal/reel-factory)), edge INT8 vision restoration ([`night-restore-edge`](https://github.com/pradeepmondal/night-restore-edge)), and scalable MLOps/LLMOps architectures
+- **Open To:** AI Engineer / MLOps / LLMOps / Applied ML roles, research collaborations, and high-leverage startup ideas
 
-### **Full-Stack Web Development Projects**  
-| Project | Description |  
-|---------|-------------|  
-| [Pro Services](https://github.com/pradeepmondal/Pro-Services) | Platform connecting professionals to customers — built with VueJS, Flask, SQLite, Redis & Celery. |  
-| [Lift Simulation](https://github.com/pradeepmondal/lift-simulation) | Web app simulating a real-world multiplayer lift system using advanced CSS and JavaScript. |  
-| [MAD1 LMS](https://github.com/pradeepmondal/MAD1-LMS) | Learning Management System built as the MAD1 capstone project @ IIT Madras. |  
-| [Laper Web App](https://github.com/pradeepmondal/laper-web-app) | Full-stack web application for the Laper platform. |  
+---
 
-### **Other Notable Contributions**  
-| Project | Description |  
-|---------|-------------|  
-| [VideoJS Seekbar Segmentation](https://github.com/pradeepmondal/videojs-seekbar-segmentation) | Custom seekbar segmentation for the VideoJS player. |  
-| [Live Coding TA Sessions](https://github.com/pradeepmondal/live-coding-ta-sessions) | Code from live TA sessions for IIT Madras courses (Flask, Vue.js, Celery, Redis). |  
+### Projects
 
-#### **Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![NoSQL](https://img.shields.io/badge/NoSQL-4DB33D?style=for-the-badge&logo=mongodb&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell_Scripting-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+| Project | Focus | Highlights & Stack |
+| :--- | :--- | :--- |
+| **[`reel-factory`](https://github.com/pradeepmondal/reel-factory)** | Multi-Agent GenAI Pipeline | `$0`-extra-cost 9:16 vertical Shorts factory: FastAPI + SQLite dashboard, private HF Dataset async queue, Colab L4/A100 batch worker (**LTX-2.3 FP8**, **Wan 2.2**, **MiniMax-H3**, **ACE-Step 1.5**), local **Kokoro-82M** TTS, `faster-whisper` animated captions, and FFmpeg assembly. |
+| **[`night-restore-edge`](https://github.com/pradeepmondal/night-restore-edge)** | Edge Vision & Quantization | Modular PyTorch `RRDBNet` (`RealESRGAN_x4plus`) 4× dark-scene denoising & super-resolution with **night-calibrated ONNX Static INT8 quantization**, `ruff`, and `pytest` CI. |
+| **[`MLOPs-Weekly-Assignments`](https://github.com/pradeepmondal/MLOPs-Weekly-Assignments)** | Cloud-Native MLOps & LLMOps | End-to-end production ML stack: **Vertex AI + GCS**, **DVC**, **Feast**, **MLflow**, **GKE (Kubernetes) + HPA**, observability/load testing, **Fairlearn + SHAP**, and **Gemma-4-e2b** fine-tuning. |
+| **[`tds-solver`](https://github.com/pradeepmondal/tds-solver)** | Agentic Tool-Calling API | FastAPI + `gpt-4o-mini` + embeddings autonomous solver (**4★ · 15 forks**). |
+| **[`llm-based-automation-agent`](https://github.com/pradeepmondal/llm-based-automation-agent)** | LLM Automation Service | Containerized Docker + FastAPI natural-language task execution engine backed by structured LLM function-calling and automated evaluation harnesses. |
+| **[`Engage2Value`](https://github.com/pradeepmondal/Engage2Value-From-Clicks-to-Conversions)** | Applied ML (Kaggle) | Two-stage **XGBoost classifier-to-regressor cascade** for zero-inflated e-commerce purchase value prediction across 116K sessions. |
+| **[`kdsh26`](https://github.com/nirajkumar1002/kdsh26)** | Character-Centric RAG | Phased narrative consistency pipeline for full-length novels using **spaCy NER**, **SentenceTransformers**, and **Pathway VectorStore** *(Team Hackathon)*. |
+| **[`Pro-Services`](https://github.com/pradeepmondal/Pro-Services)** | Full-Stack Web App | Household services marketplace built with **Vue 3**, **Flask**, **SQLite**, **Redis**, and **Celery / Celery Beat**. |
 
-#### **Frameworks**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![VueJS](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![NextJS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+---
 
-#### **Libraries & AI Tools**
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+### Technical Stack
 
-#### **Developer Tools & Infrastructure**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` · `JavaScript` · `SQL` · `C++` · `C` · `Bash` |
+| **AI / LLMs / ML** | `PyTorch` · `Transformers` · `RLHF` · `LangChain` · `LangGraph` · `ONNX Runtime` · `SentenceTransformers` · `XGBoost` · `LightGBM` · `Scikit-learn` · `SHAP` · `Fairlearn` |
+| **MLOps & Cloud** | `Docker` · `Kubernetes (GKE)` · `Vertex AI` · `GCP` · `Azure` · `MLflow` · `DVC` · `Feast` · `Hugging Face Hub` · `GitHub Actions` · `uv` · `pytest` |
+| **Backend & Web** | `FastAPI` · `Flask` · `Celery` · `Redis` · `Vue.js` · `React` · `Next.js` · `Node.js` · `SQLite` · `MongoDB` · `FFmpeg` |
 
+---
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=120&section=footer)
+### YouTube Channels
+
+[![Reimagine Box](https://img.shields.io/badge/Reimagine_Box-@ReimagineBox-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@ReimagineBox)
+[![ProVentures](https://img.shields.io/badge/ProVentures-@proventures5101-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@proventures5101)
+[![Pradeep Mondal](https://img.shields.io/badge/Pradeep_Mondal-@PradeepMondal-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@PradeepMondal)
+
+---
+
+<div align="center">
+  <sub>Always learning, shipping, and writing about practical AI systems. Visit <a href="https://pradeepmondal.github.io">pradeepmondal.github.io</a> or reach out via <a href="mailto:hi.pradeepmondal@gmail.com">email</a>, <a href="https://www.linkedin.com/in/impradeepmondal">LinkedIn</a>, or <a href="https://x.com/ppmtwts">X (@ppmtwts)</a>.</sub>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:2563eb&height=100&section=footer&animation=fadeIn" width="100%" alt="Animated wave footer" />
